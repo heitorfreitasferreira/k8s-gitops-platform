@@ -26,7 +26,7 @@ variable "metallb_version" {
 variable "traefik_version" {
   description = "Versao do chart do Traefik."
   type        = string
-  default     = "42.0.0"
+  default     = "43.0.0"
 }
 
 variable "argocd_version" {
