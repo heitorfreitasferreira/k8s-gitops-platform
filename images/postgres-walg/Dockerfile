@@ -6,7 +6,7 @@ ARG POSTGRES_IMAGE=postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc98240
 # Estagio 1: baixa o binario do WAL-G do release oficial, com checksum pinado.
 # Mesmo padrao do cloud-init do MinIO (download pinado + sha256 verificado).
 # ---------------------------------------------------------------------------
-FROM alpine:3.21@sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab AS fetch
+FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS fetch
 
 ARG WALG_VERSION=3.0.7
 ARG WALG_SHA256=76d51ed915165d45314bc947300b9d1776adb2d875d857f580a730fd6f66900e
