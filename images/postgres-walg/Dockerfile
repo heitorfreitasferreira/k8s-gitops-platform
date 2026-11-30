@@ -1,6 +1,6 @@
 # ABOUTME: Postgres 16 (Alpine) com o binario do WAL-G para backup continuo no MinIO.
 # ABOUTME: O binario do WAL-G e glibc, entao roda no Alpine via gcompat.
-ARG POSTGRES_IMAGE=postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea
+ARG POSTGRES_IMAGE=postgres:16-alpine@sha256:f2f98726820d0342055351c6e9d36e705f5bfffb3dd53ff556325114b08afb6d
 
 # ---------------------------------------------------------------------------
 # Estagio 1: baixa o binario do WAL-G do release oficial, com checksum pinado.
